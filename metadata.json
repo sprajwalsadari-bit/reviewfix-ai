@@ -1,0 +1,8 @@
+{
+  "name": "Remix: AI Product Decision Engine",
+  "description": "A modern analytics dashboard that transforms product reviews into actionable insights using AI features like sentiment analysis, feature extraction, and priority ranking.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
